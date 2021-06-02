@@ -1,4 +1,4 @@
-# The following contains features implemented in the sprint creating Project 1 and features remaining to be implemented in future versions:
+The following contains features implemented in the sprint creating Project 1 and features remaining to be implemented in future versions:
 
 ## Things That Went Well
 * Added programmatic functionality with Visualforce pages
